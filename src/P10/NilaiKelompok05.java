@@ -29,7 +29,7 @@ public class NilaiKelompok05 {
                         nilai = ael.nextInt();
 
                         if (nilai < 0 || nilai > 100) {
-                            System.out.println("Nilai harus diantara 1-100, Ulangi input!");
+                            System.out.println("Nilai harus diantara 0-100, Ulangi input!");
                         }
 
                     } while (nilai < 0 || nilai > 100);
