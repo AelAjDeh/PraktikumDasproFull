@@ -8,15 +8,10 @@ public class ArrayBilangan05 {
     Scanner ael = new Scanner(System.in);
 
     public static void main(String[] args) {
-        int[] bil = new int[4];
-
-        bil[0] = 5;
-        bil[1] = 13;
-        bil[2] = -6;
-        bil[3] = 25;
+        int[] bil = {5, 13, -7, 17};
 
         for (int i = 0; i < bil.length; i++) {
-            System.out.println("bil[" + i + "} = " + bil[i]);
+            System.out.println("bil[" + i + "] = " + bil[i]);
         }
 
         for (int nilai : bil) {
