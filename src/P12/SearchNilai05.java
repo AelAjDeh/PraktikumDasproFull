@@ -7,30 +7,16 @@ public class SearchNilai05 {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
 
-        System.out.print("Masukkan banyaknya nilai yang akan diinput: ");
-        int jumlahElemen = input.nextInt();
-
-        int[] nilai = new int[jumlahElemen];
-
-        for (int i = 0; i < nilai.length; i++) {
-            System.out.print("Masukkan nilai mahasiswa ke-" + (i + 1) + ": ");
-            nilai[i] = input.nextInt();
-        }
-
-        System.out.print("Masukkan nilai yang ingin dicari: ");
-        int key = input.nextInt();
-
-        boolean ditemukan = false;
-        for (int i = 0; i < nilai.length; i++) {
-            if (nilai[i] == key) {
-                System.out.println("\nNilai " + key + " ketemu, merupakan nilai mahasiswa ke-" + (i + 1) + " (indeks ke-" + i + ")");
-                ditemukan = true;
-                break;
+        int[] nilai = { 78, 65, 90, 55, 88, 72 };
+        for (int i = 0; i < nilai.length - 1; i++) {
+            for (int j = 0; j < nilai.length - 1 - i; j++) {
+                if (nilai[j] < nilai[j + 1]) {
+                    int temp = nilai[j];
+                    nilai[j] = nilai[j + 1];
+                    nilai[j + 1] = temp;
+                }
             }
         }
-
-        if (!ditemukan) {
-            System.out.println("\nNilai " + key + " tidak ditemukan.");
-        }
+        System.out.println(Arrays.toString(nilai));
     }
 }
